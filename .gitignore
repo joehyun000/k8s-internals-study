@@ -1,0 +1,9 @@
+.DS_Store
+*.log
+*.out
+*.csv
+.vagrant/
+.idea/
+.vscode/
+results/*.png
+!results/.gitkeep
